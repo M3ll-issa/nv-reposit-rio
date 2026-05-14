@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman';
+    background: #ffe6f2;
+    color: #4d004d;
+}
+
+header {
+    background: linear-gradient(90deg, #ff66b2, #ff99cc);
+    text-align: center;
+    padding: 40px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+main {
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 3px solid #ff99cc;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.2);
+}
+
+.card h2 {
+    color: #ff3399;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ff99cc;
+    color: white;
+    font-weight: bold;
+}
